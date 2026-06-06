@@ -59,5 +59,5 @@ Edit
 keylog.txt
 📍Location: Same directory where keylogger.py is located.
 
-This file contains the logged keystrokes, including characters, special keys, and entered credentials (if any).
+This file contains the logged keystrokes, including characters, special keys, and entered credentials (if any)
 
